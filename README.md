@@ -122,6 +122,7 @@ The architecture deliberately separates **conversation handling** from **busines
 ```
 
 ---
+![Workflow Canvas](screenshots/first.png)
 
 ## Key Features
 
