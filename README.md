@@ -5,10 +5,7 @@
 ## Overview
 
 A restaurant receiving multiple customer calls simultaneously can miss or incorrectly capture requests when staff are responsible for manually handling every interaction.
-
-This project explores how **conversational AI and deterministic workflow automation** can work together to reliably capture, validate, process, and record customer requests.
-
-The system connects a Vapi voice agent to an n8n automation workflow that applies restaurant-specific business rules before confirmed transactions are recorded.
+I built this system to solve that. It connects a Vapi AI voice agent to an n8n backend that takes customer calls, checks menu availability, recalculates prices directly from Airtable (so the AI never hallucinates totals), and logs confirmed orders automatically.
 
 **Core flow:**
 
