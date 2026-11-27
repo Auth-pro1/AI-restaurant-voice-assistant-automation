@@ -4,9 +4,11 @@
 
 ## Overview
 
-A restaurant receiving multiple customer calls simultaneously can **miss or incorrectly capture requests when staff are responsible for manually handling every interaction**.
+A restaurant receiving multiple customer calls simultaneously can **miss or incorrectly capture requests, when staffs are responsible for handling every interaction manually**.
 
-This system is built to solve that. It connects a Vapi AI voice agent to an n8n backend that takes customer calls, checks menu availability, recalculates prices directly from Airtable (so the AI never hallucinates totals), and logs confirmed orders automatically.
+This system is built to ensure no customer request were missed during peak hours. 
+
+It connects a Vapi AI voice agent to an n8n backend that takes customer calls, checks menu availability, recalculates prices directly from Airtable (so the AI never hallucinates totals), and logs confirmed orders automatically.
 
 **Core flow:**
 
