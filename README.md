@@ -284,22 +284,14 @@ Current limitations include:
 
 ---
 
-## Future Improvements
+### Future Improvements
 
 A production-oriented version could include:
 
-* Robust address and location matching
-* Automated menu and inventory synchronization
-* Payment processing with Paystack
-* Real-time order-status notifications
-* More advanced reservation availability management
-* Centralized error handling and retry mechanisms
-* Conversation and transaction logging
-* Operational monitoring dashboard
-* Request and failure analytics
-* Automated reporting
-* Authentication and access control
-* Improved observability and workflow monitoring
+- **Robust Address and Location Matching:** Integrating Google Maps or location APIs for precise delivery zone verification.
+- **Two-Way Reservation Sync:** Live table availability checks synced directly with restaurant booking software or calendars.
+- **Customer Status Notifications:** Automated SMS or WhatsApp updates to alert customers when orders are confirmed or out for delivery.
+- **Centralized Retry Handling:** Automated retry logic for failed webhook payloads before escalating to staff.
 
 ---
 
